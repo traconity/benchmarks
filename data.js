@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1793932745554,
+  "lastUpdate": 1796875276373,
   "repoUrl": "https://github.com/traconity/tracon",
   "entries": {
     "Benchmark": [
@@ -20214,6 +20214,32 @@ window.BENCHMARK_DATA = {
             "value": 99587734.9076923,
             "unit": "ns",
             "range": "± 779674.4418964469"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "committer": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "id": "42a2361a5b84087d4837c2ad2a20a664b7660369",
+          "message": "Update dependency CliWrap to 3.10.5",
+          "timestamp": "2026-11-02T13:05:56Z",
+          "url": "https://github.com/traconity/tracon/pull/455/commits/42a2361a5b84087d4837c2ad2a20a664b7660369"
+        },
+        "date": 1796875275950,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Tracon.Benchmarks.PlanningBenchmark.CellList",
+            "value": 81589644.17582418,
+            "unit": "ns",
+            "range": "± 1025565.3522428493"
           }
         ]
       }
