@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796875276373,
+  "lastUpdate": 1797016795223,
   "repoUrl": "https://github.com/traconity/tracon",
   "entries": {
     "Benchmark": [
@@ -20240,6 +20240,32 @@ window.BENCHMARK_DATA = {
             "value": 81589644.17582418,
             "unit": "ns",
             "range": "± 1025565.3522428493"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "committer": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "id": "5b7ffe27a229e04eb1fff91cc581f3cde6deee3b",
+          "message": "Update dotnet",
+          "timestamp": "2026-11-02T13:05:56Z",
+          "url": "https://github.com/traconity/tracon/pull/457/commits/5b7ffe27a229e04eb1fff91cc581f3cde6deee3b"
+        },
+        "date": 1797016794996,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Tracon.Benchmarks.PlanningBenchmark.CellList",
+            "value": 118690505.98571427,
+            "unit": "ns",
+            "range": "± 493804.968183154"
           }
         ]
       }
