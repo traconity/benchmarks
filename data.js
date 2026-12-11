@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797016795223,
+  "lastUpdate": 1797017754203,
   "repoUrl": "https://github.com/traconity/tracon",
   "entries": {
     "Benchmark": [
@@ -20266,6 +20266,36 @@ window.BENCHMARK_DATA = {
             "value": 118690505.98571427,
             "unit": "ns",
             "range": "± 493804.968183154"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jjones@outlook.cz",
+            "name": "Jan Jones",
+            "username": "jjonescz"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "dace51950eed829b3d4f7aa4210c2e8aa3ac3251",
+          "message": "Update dotnet (#457)",
+          "timestamp": "2026-12-11T20:29:50+01:00",
+          "tree_id": "7f1c9fa38fa2029d55ac9e19620bffd1f2119547",
+          "url": "https://github.com/traconity/tracon/commit/dace51950eed829b3d4f7aa4210c2e8aa3ac3251"
+        },
+        "date": 1797017753856,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Tracon.Benchmarks.PlanningBenchmark.CellList",
+            "value": 145498366.2777778,
+            "unit": "ns",
+            "range": "± 2950032.465038095"
           }
         ]
       }
