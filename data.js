@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797017754203,
+  "lastUpdate": 1797055638931,
   "repoUrl": "https://github.com/traconity/tracon",
   "entries": {
     "Benchmark": [
@@ -20296,6 +20296,32 @@ window.BENCHMARK_DATA = {
             "value": 145498366.2777778,
             "unit": "ns",
             "range": "± 2950032.465038095"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "committer": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "id": "d479c5f4193e1ec584e3fcac18d456ca4b8f6608",
+          "message": "Update dependency FluentAssertions to 7.2.2",
+          "timestamp": "2026-11-02T13:05:56Z",
+          "url": "https://github.com/traconity/tracon/pull/458/commits/d479c5f4193e1ec584e3fcac18d456ca4b8f6608"
+        },
+        "date": 1797055638644,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Tracon.Benchmarks.PlanningBenchmark.CellList",
+            "value": 82988808.42857143,
+            "unit": "ns",
+            "range": "± 977129.8317088562"
           }
         ]
       }
