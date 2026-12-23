@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797055638931,
+  "lastUpdate": 1797990033178,
   "repoUrl": "https://github.com/traconity/tracon",
   "entries": {
     "Benchmark": [
@@ -20322,6 +20322,32 @@ window.BENCHMARK_DATA = {
             "value": 82988808.42857143,
             "unit": "ns",
             "range": "± 977129.8317088562"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "committer": {
+            "name": "traconity",
+            "username": "traconity"
+          },
+          "id": "3b5a65308bcdc36cce8171d03dc9eb65ebcae065",
+          "message": "Update dorny/test-reporter action to v3",
+          "timestamp": "2026-11-02T13:05:56Z",
+          "url": "https://github.com/traconity/tracon/pull/450/commits/3b5a65308bcdc36cce8171d03dc9eb65ebcae065"
+        },
+        "date": 1797990032705,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Tracon.Benchmarks.PlanningBenchmark.CellList",
+            "value": 101657283.65789473,
+            "unit": "ns",
+            "range": "± 2112587.008421922"
           }
         ]
       }
